@@ -1,18 +1,39 @@
-## Getting Started
+# VaseApp JDBC
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Evidencia
 
-## Folder Structure
+GA7-220501096-AA2-EV01
+Codificación de módulos del software según requerimientos del proyecto.
 
-The workspace contains two folders by default, where:
+## Descripción
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Este proyecto fue desarrollado en Java utilizando JDBC para conectarse a una base de datos MySQL.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+El sistema implementa las operaciones CRUD (Crear, Consultar, Actualizar, Eliminar y Listar) sobre la tabla de usuarios.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Tecnologías utilizadas
 
-## Dependency Management
+- Java
+- JDBC
+- MySQL
+- MySQL Connector/J 9.7
+- Git
+- GitHub
+- Visual Studio Code
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Funcionalidades
+
+- Conexión a MySQL
+- Registrar usuarios
+- Consultar usuarios
+- Actualizar usuarios
+- Eliminar usuarios
+- Listar usuarios
+
+## Autor
+
+Raúl Andrés Salazar Cerón
+
+## Repositorio
+
+https://github.com/raulsalazar2010/VaseAppJDBC
